@@ -1,5 +1,5 @@
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi,%20I'm%20Yuchul%20Jung%20💡&fontSize=60&animation=fadeIn&fontAlignY=38&desc=Robotics&descAlignY=55&descAlign=72.8)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi,%20I'm%20Yuchul%20Jung%20💡&fontSize=60&animation=fadeIn&fontAlignY=38&desc=AI,SW%20Engineer&descAlignY=55&descAlign=72.8)
 
 ### :mortar_board: Education
 <!-- **I am studying at the Department of Robotics of Kwangwoon University.** -->
