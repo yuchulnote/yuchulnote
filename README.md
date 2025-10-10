@@ -2,13 +2,13 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi,%20I'm%20Yuchul%20Jung%20💡&fontSize=60&animation=fadeIn&fontAlignY=38&desc=AI,SW%20Engineer&descAlignY=55&descAlign=72.8)
 
 ### :fire: Experience
-> Representative of "대리의신5호점" (2021.2~)<br>
-> Developer of "대리의신" (2022.08 ~ 2023.05)<br>
-> Internship of "Petnow", Backend AI (2023.06 ~ 2023.12)<br>
-> Smile Gate Member of 'AI Future Lab, 3rd' (2023.06 ~ 2023.12)<br>
-> AI Webtoon Search Engine "ODI", Cofounder & Developer (2023.07 ~ 2023.12)<br>
-> AI Muscle Activity Analysis Device "MuscleSync", Cofounder & CTO(COO) (2024.01 ~ 2025.03)
 > Technical Development Div. Manager of "HospiCare" (2025.06~)<br>
+> AI Muscle Activity Analysis Device "MuscleSync", Cofounder & CTO(COO) (2024.01 ~ 2025.03)
+> AI Webtoon Search Engine "ODI", Cofounder & Developer (2023.07 ~ 2023.12)<br>
+> Smile Gate Member of 'AI Future Lab, 3rd' (2023.06 ~ 2023.12)<br>
+> Internship of "Petnow", Backend AI (2023.06 ~ 2023.12)<br>
+> Developer of "대리의신" (2022.08 ~ 2023.05)<br>
+> Representative of "대리의신5호점" (2021.2~)<br>
 <br>
 
 <!-- 나중에 추가하기
@@ -74,6 +74,7 @@
 > [<img height="48px" width="48px" alt="Icone Instagram" src="https://skillicons.dev/icons?i=instagram&theme=light"/>](https://www.instagram.com/yuchul2_0_0/)
 <br>
 
+<!--
 ### :crown: My Achievements
 [![Solved.ac프로필](http://mazassumnida.wtf/api/generate_badge?boj=yuddol98)](https://solved.ac/yuddol98)
 
@@ -82,4 +83,5 @@
 ![Programmers Badge](https://raw.githubusercontent.com/yuchulnote/Programmers_Badge_Generator/main/result/result.svg)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&&color=gradient&height=80&section=footer&fontSize=90)
+-->
 <br>
