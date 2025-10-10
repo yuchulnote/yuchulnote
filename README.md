@@ -1,15 +1,6 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi,%20I'm%20Yuchul%20Jung%20💡&fontSize=60&animation=fadeIn&fontAlignY=38&desc=AI,SW%20Engineer&descAlignY=55&descAlign=72.8)
 
-### :mortar_board: Education
-<!-- **I am studying at the Department of Robotics of Kwangwoon University.** -->
-> 🏫 B.S. Student, Department of Robotics, Kwangwoon University. (2022.3~)<br>
->> Major in Intelligent System
->>
->> ⚜️ Club : BARAM (Robotics Academic Group).(2022.3~)<br>
->>> Club President(2023')<br>
-<br>
-
 ### :fire: Experience
 > Representative of "대리의신5호점" (2021.2~)<br>
 > Developer of "대리의신" (2022.08 ~ 2023.05)<br>
@@ -70,6 +61,12 @@
 > 동물의 생체 정보를 취득하기 위한 영상의 촬영 각도를 검출하기 위한 방법 및 전자 장치, **등록**<br>
 > 근활성도 예측 인공지능 모델 생성 방법 및 장치, 출원<br>
 > 인공지능 기반의 근활성도 분석 서비스 제공 방법 및 시스템, 출원<br>
+<br>
+
+### :mortar_board: Education
+<!-- **I am studying at the Department of Robotics of Kwangwoon University.** -->
+> 🏫 B.S. Student, Department of Robotics, Kwangwoon University. (2022.3~)<br>
+>> Major in Intelligent System
 <br>
 
 ### 👉 Contact Me
